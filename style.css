@@ -24,8 +24,12 @@ background: #111827;
   padding: 1rem 0;
 }
 .logo {
-  height:36px;
+  max-height:50px;
+  max-width:100%;
   width: auto;
+  height:auto;
+  object-fit: contain;
+
 }
 nav a {
   color: white;
