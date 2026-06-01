@@ -1,0 +1,2 @@
+# qentro
+business ideas
