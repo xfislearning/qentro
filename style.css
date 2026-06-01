@@ -67,6 +67,22 @@ nav a {
   border-radius: 8px;
   background: white;
 }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+}
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+textarea {
+  resize: vertical;
+}
+
 footer {
   background: #111827;
   color: white;
