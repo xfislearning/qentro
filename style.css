@@ -30,10 +30,9 @@ header {
 
 
 nav a,
-nav a:visited {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
+nav a:visited,
+nav a:link {
+  color: white !important;
 }
 
 nav a:hover,
