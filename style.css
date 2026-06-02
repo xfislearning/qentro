@@ -23,12 +23,21 @@ background: #111827;
   align-items: center;
   padding: 1rem 0;
 }
-.logo {
-  max-height:50px;
-  max-width:100%;
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.logo-image {
+  max-height: 40px;
+  max-width: 150px;
   width: auto;
-  height:auto;
+  height: auto;
+  display: block;
   object-fit: contain;
+}
 
 }
 nav a {
