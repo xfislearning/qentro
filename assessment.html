@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Assessment | Qentro</title>
+  <meta name="description" content="Six quick questions to find out where AI would pay off first in your business. Free written recommendation." />
+  <link rel="icon" type="image/png" href="assets/q-sign.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sparkgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fd0dd"/><stop offset="1" stop-color="#7deac6"/></linearGradient></defs></svg>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Qentro home">
+      <img src="assets/q-sign.png" alt="Qentro logo" />
+      <b>Qentro</b>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="solutions.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a>
+      <a class="nav-cta" href="assessment.html" style="outline:2px solid #7deac6">Self-Assessment</a>
+    </div>
+  </nav>
+</header>
+<main>
+
+<section class="dark page-hero" style="text-align:center;">
+  <div class="section-inner">
+    <p class="eyebrow" style="justify-content:center;"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z" fill="url(#sparkgrad)"/></svg> Self-Assessment</p>
+    <h1>Where would AI <span class="grad-text">pay off first?</span></h1>
+    <p class="lead" style="margin-left:auto; margin-right:auto;">Six quick questions. At the end, leave your email and we’ll send a short written recommendation — free, no obligation.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:40px;">
+  <div class="card quiz-card">
+    <div class="quiz-top"><span>Qentro Assessment</span><span class="quiz-count">Question 1 of 6</span></div>
+    <div class="quiz-progress"><i></i></div>
+
+      <div class="quiz-q current" data-key="data_sensitivity">
+        <h3>1. How sensitive is the data your business handles?</h3>
+        <div class="quiz-opts"><button type="button">Highly regulated (health, legal, financial records)</button><button type="button">Confidential business data (contracts, customer records)</button><button type="button">Mostly non-sensitive</button></div>
+        
+      </div>
+
+      <div class="quiz-q" data-key="hours_lost">
+        <h3>2. Where does your team lose the most hours each week?</h3>
+        <div class="quiz-opts"><button type="button">Answering repetitive customer questions</button><button type="button">Writing documents, proposals, or reports</button><button type="button">Searching for information across files and systems</button><button type="button">Manual data entry and admin</button></div>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+
+      <div class="quiz-q" data-key="current_ai_use">
+        <h3>3. Is anyone in your company using AI tools today?</h3>
+        <div class="quiz-opts"><button type="button">Yes — but unmanaged, people use whatever they find</button><button type="button">A little, in approved tools</button><button type="button">No — partly because of privacy concerns</button></div>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+
+      <div class="quiz-q" data-key="internal_ownership">
+        <h3>4. Do you have anyone who could own an AI initiative internally?</h3>
+        <div class="quiz-opts"><button type="button">Yes, we have technical staff</button><button type="button">Someone interested, but no time or expertise</button><button type="button">No — we’d need a partner to own it</button></div>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+
+      <div class="quiz-q" data-key="driver">
+        <h3>5. What’s driving your interest right now?</h3>
+        <div class="quiz-opts"><button type="button">Competitors are moving faster than us</button><button type="button">Our offering needs to innovate</button><button type="button">Costs — we need to do more with the same team</button><button type="button">Curiosity — exploring what’s possible</button></div>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+
+      <div class="quiz-q" data-key="timeline">
+        <h3>6. How soon would you want something working?</h3>
+        <div class="quiz-opts"><button type="button">Within the next 1–3 months</button><button type="button">This year</button><button type="button">No timeline — gathering information</button></div>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+      <div class="quiz-q" data-key="contact">
+        <h3>Done — where should we send your recommendation?</h3>
+        <p class="muted" style="font-size:.95rem;">Only name, company, and email are required. Your answers are sent by email — nothing is stored on a server.</p>
+        <label for="q-name">Name</label><input id="q-name" type="text" placeholder="Your name" autocomplete="name" />
+        <label for="q-company">Company</label><input id="q-company" type="text" placeholder="Company name" autocomplete="organization" />
+        <label for="q-email">Email</label><input id="q-email" type="email" placeholder="you@company.com" autocomplete="email" />
+        <button id="quiz-submit" class="button primary" style="width:100%; margin-top:20px;">Send my recommendation</button>
+        <p class="quiz-status" role="status"></p>
+        <button type="button" class="quiz-back">&larr; Back</button>
+      </div>
+  </div>
+  <noscript><p class="muted" style="text-align:center; margin-top:20px;">The assessment needs JavaScript. You can also email us directly: customerfirst@qentrotech.com</p></noscript>
+</section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <p>© <span class="year"></span> Qentro. Private AI solutions for growing organizations.</p>
+    <div class="footer-links">
+      <a href="free-tools.html">Free Tools</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="community.html">Community</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
